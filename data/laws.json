@@ -35254,7 +35254,7 @@
     "titleKana": "きんゆうしょうひんとりひきほう",
     "abbrev": "金商法,証取法",
     "category": "金融・保険",
-    "updatedAt": "2026-10-06T09:36:21+09:00",
+    "updatedAt": "2026-11-30T00:01:25+09:00",
     "promulgationDate": "1948-04-13",
     "repealStatus": "None",
     "repealDate": null,
@@ -37115,7 +37115,7 @@
     "titleKana": "こうにんかいけいしほう",
     "abbrev": null,
     "category": "産業通則",
-    "updatedAt": "2026-10-27T15:48:19+09:00",
+    "updatedAt": "2026-11-30T00:03:17+09:00",
     "promulgationDate": "1948-07-06",
     "repealStatus": "None",
     "repealDate": null,
@@ -606214,7 +606214,7 @@
     "titleKana": "きんゆうしょうひんとりひきほうだいろくしょうのにのきていによるかちょうきんにかんするないかくふれい",
     "abbrev": "金商法第六章の二の規定による課徴金に関する内閣府令",
     "category": "金融・保険",
-    "updatedAt": "2025-04-02T07:44:03+09:00",
+    "updatedAt": "2026-11-30T00:03:55+09:00",
     "promulgationDate": "2005-03-04",
     "repealStatus": "None",
     "repealDate": null,
@@ -606319,7 +606319,20 @@
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
-    "future": []
+    "future": [
+      {
+        "revisionId": "417M60000002017_20261130_508M60000002080",
+        "enforcedAt": "2026-11-30",
+        "promulgatedAt": "2026-09-16",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60000002080",
+        "amendmentLawNum": "令和八年内閣府令第八十号",
+        "amendmentLawName": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      }
+    ]
   },
   {
     "lawId": "417M60000002021",
@@ -648470,7 +648483,7 @@
     "titleKana": "こうにんかいけいしほうのきていによるかちょうきんにかんするないかくふれい",
     "abbrev": null,
     "category": "産業通則",
-    "updatedAt": "2025-04-02T08:58:14+09:00",
+    "updatedAt": "2026-11-30T00:05:06+09:00",
     "promulgationDate": "2007-12-07",
     "repealStatus": "None",
     "repealDate": null,
@@ -648563,7 +648576,20 @@
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
-    "future": []
+    "future": [
+      {
+        "revisionId": "419M60000002082_20261130_508M60000002081",
+        "enforcedAt": "2026-11-30",
+        "promulgatedAt": "2026-09-16",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60000002081",
+        "amendmentLawNum": "令和八年内閣府令第八十一号",
+        "amendmentLawName": "公認会計士法の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      }
+    ]
   },
   {
     "lawId": "419M60000002083",
@@ -829426,7 +829452,7 @@
     "titleKana": "きんゆうしょうひんとりひきほうのしんぱんてつづきとうにおけるさんこうにんおよびかんていにんのりょひおよびてあてにかんするないかくふれい",
     "abbrev": null,
     "category": "金融・保険",
-    "updatedAt": "2025-04-08T10:21:13+09:00",
+    "updatedAt": "2026-11-30T00:06:07+09:00",
     "promulgationDate": "2025-03-26",
     "repealStatus": "None",
     "repealDate": null,
@@ -829446,7 +829472,20 @@
       "amendmentLawNameKana": null,
       "amendmentType": "1"
     },
-    "future": []
+    "future": [
+      {
+        "revisionId": "507M60000002021_20261130_508M60000002080",
+        "enforcedAt": "2026-11-30",
+        "promulgatedAt": "2026-09-16",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60000002080",
+        "amendmentLawNum": "令和八年内閣府令第八十号",
+        "amendmentLawName": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      }
+    ]
   },
   {
     "lawId": "507M60000002022",
@@ -829460,7 +829499,7 @@
     "titleKana": "こうにんかいけいしほうのしんぱんてつづきにおけるさんこうにんおよびかんていにんのりょひおよびてあてにかんするないかくふれい",
     "abbrev": null,
     "category": "産業通則",
-    "updatedAt": "2025-04-08T10:18:09+09:00",
+    "updatedAt": "2026-11-30T00:06:22+09:00",
     "promulgationDate": "2025-03-26",
     "repealStatus": "None",
     "repealDate": null,
@@ -829480,7 +829519,20 @@
       "amendmentLawNameKana": null,
       "amendmentType": "1"
     },
-    "future": []
+    "future": [
+      {
+        "revisionId": "507M60000002022_20261130_508M60000002081",
+        "enforcedAt": "2026-11-30",
+        "promulgatedAt": "2026-09-16",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60000002081",
+        "amendmentLawNum": "令和八年内閣府令第八十一号",
+        "amendmentLawName": "公認会計士法の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      }
+    ]
   },
   {
     "lawId": "507M60000002058",
