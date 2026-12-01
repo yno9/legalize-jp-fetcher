@@ -25595,7 +25595,7 @@
     "titleKana": "ゆうびんほう",
     "abbrev": null,
     "category": "郵務",
-    "updatedAt": "2026-06-19T10:19:45+09:00",
+    "updatedAt": "2026-12-01T00:01:24+09:00",
     "promulgationDate": "1947-12-12",
     "repealStatus": "None",
     "repealDate": null,
@@ -25758,11 +25758,23 @@
         "amendmentLawName": "民事訴訟法等の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "322AC0000000165_20260619_508AC0000000042",
+        "enforcedAt": "2026-06-19",
+        "promulgatedAt": "2026-06-19",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508AC0000000042",
+        "amendmentLawNum": "令和八年法律第四十二号",
+        "amendmentLawName": "郵便法及び民間事業者による信書の送達に関する法律の一部を改正する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "322AC0000000165_20260619_508AC0000000042",
-      "enforcedAt": "2026-06-19",
+      "revisionId": "322AC0000000165_20261201_508AC0000000042",
+      "enforcedAt": "2026-12-01",
       "promulgatedAt": "2026-06-19",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
@@ -25772,20 +25784,7 @@
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
-    "future": [
-      {
-        "revisionId": "322AC0000000165_20261218_508AC0000000042",
-        "enforcedAt": "2026-12-18",
-        "promulgatedAt": "2026-06-19",
-        "scheduledEnforcedAt": "2026-12-18",
-        "enforcementComment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
-        "amendmentLawId": "508AC0000000042",
-        "amendmentLawNum": "令和八年法律第四十二号",
-        "amendmentLawName": "郵便法及び民間事業者による信書の送達に関する法律の一部を改正する法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      }
-    ]
+    "future": []
   },
   {
     "lawId": "322AC0000000170",
@@ -71273,7 +71272,7 @@
     "titleKana": "ほごしほう",
     "abbrev": null,
     "category": "刑事",
-    "updatedAt": "2025-06-01T05:40:24+09:00",
+    "updatedAt": "2026-12-01T00:04:24+09:00",
     "promulgationDate": "1950-05-25",
     "repealStatus": "None",
     "repealDate": null,
@@ -71328,34 +71327,33 @@
         "amendmentLawName": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "325AC0000000204_20250601_504AC0000000068",
-      "enforcedAt": "2025-06-01",
-      "promulgatedAt": "2022-06-17",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "504AC0000000068",
-      "amendmentLawNum": "令和四年法律第六十八号",
-      "amendmentLawName": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
       {
-        "revisionId": "325AC0000000204_20261209_507AC0000000082",
-        "enforcedAt": "2026-12-09",
-        "promulgatedAt": "2025-12-10",
-        "scheduledEnforcedAt": "2026-12-09",
-        "enforcementComment": "公布の日から起算して一年を超えない範囲内において政令で定める日",
-        "amendmentLawId": "507AC0000000082",
-        "amendmentLawNum": "令和七年法律第八十二号",
-        "amendmentLawName": "更生保護制度の充実を図るための保護司法等の一部を改正する法律",
+        "revisionId": "325AC0000000204_20250601_504AC0000000068",
+        "enforcedAt": "2025-06-01",
+        "promulgatedAt": "2022-06-17",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "504AC0000000068",
+        "amendmentLawNum": "令和四年法律第六十八号",
+        "amendmentLawName": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "325AC0000000204_20261201_507AC0000000082",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2025-12-10",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "507AC0000000082",
+      "amendmentLawNum": "令和七年法律第八十二号",
+      "amendmentLawName": "更生保護制度の充実を図るための保護司法等の一部を改正する法律",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "325AC0000000205",
@@ -144728,7 +144726,7 @@
     "titleKana": "こうせいねんきんほけんほう",
     "abbrev": "厚生年金法",
     "category": "社会保険",
-    "updatedAt": "2026-10-27T15:56:55+09:00",
+    "updatedAt": "2026-12-01T00:05:15+09:00",
     "promulgationDate": "1954-05-19",
     "repealStatus": "None",
     "repealDate": null,
@@ -145215,11 +145213,23 @@
         "amendmentLawName": "事業性融資の推進等に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "329AC0000000115_20261001_507AC0000000074",
+        "enforcedAt": "2026-10-01",
+        "promulgatedAt": "2025-06-20",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "507AC0000000074",
+        "amendmentLawNum": "令和七年法律第七十四号",
+        "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "329AC0000000115_20261001_507AC0000000074",
-      "enforcedAt": "2026-10-01",
+      "revisionId": "329AC0000000115_20261201_507AC0000000074",
+      "enforcedAt": "2026-12-01",
       "promulgatedAt": "2025-06-20",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
@@ -145230,18 +145240,6 @@
       "amendmentType": "3"
     },
     "future": [
-      {
-        "revisionId": "329AC0000000115_20261201_507AC0000000074",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2025-06-20",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "507AC0000000074",
-        "amendmentLawNum": "令和七年法律第七十四号",
-        "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
       {
         "revisionId": "329AC0000000115_20270901_507AC0000000074",
         "enforcedAt": "2027-09-01",
@@ -172570,13 +172568,13 @@
     "titleKana": "そぜいとくべつそちほう",
     "abbrev": "租特法",
     "category": "国税",
-    "updatedAt": "2026-09-15T13:15:57+09:00",
+    "updatedAt": "2026-12-01T09:49:03+09:00",
     "promulgationDate": "1957-03-31",
     "repealStatus": "None",
     "repealDate": null,
     "remainInForce": false,
     "mission": "New",
-    "currentRevisionStatus": "UnEnforced",
+    "currentRevisionStatus": "CurrentEnforced",
     "past": [
       {
         "revisionId": "332AC0000000026_20170401_428AC1000000070",
@@ -174521,36 +174519,22 @@
         "amendmentLawName": "地域公共交通の活性化及び再生に関する法律の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "332AC0000000026_20261101_507AC0000000013",
-      "enforcedAt": "2026-11-01",
-      "promulgatedAt": "2025-03-31",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "507AC0000000013",
-      "amendmentLawNum": "令和七年法律第十三号",
-      "amendmentLawName": "所得税法等の一部を改正する法律",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
       {
-        "revisionId": "332AC0000000026_20261126_508AC0000000012",
-        "enforcedAt": "2026-11-26",
-        "promulgatedAt": "2026-03-31",
-        "scheduledEnforcedAt": "2026-11-26",
-        "enforcementComment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）の施行の日",
-        "amendmentLawId": "508AC0000000012",
-        "amendmentLawNum": "令和八年法律第十二号",
+        "revisionId": "332AC0000000026_20261101_507AC0000000013",
+        "enforcedAt": "2026-11-01",
+        "promulgatedAt": "2025-03-31",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "507AC0000000013",
+        "amendmentLawNum": "令和七年法律第十三号",
         "amendmentLawName": "所得税法等の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
       },
       {
-        "revisionId": "332AC0000000026_20261201_508AC0000000012",
-        "enforcedAt": "2026-12-01",
+        "revisionId": "332AC0000000026_20261120_508AC0000000012",
+        "enforcedAt": "2026-11-20",
         "promulgatedAt": "2026-03-31",
         "scheduledEnforcedAt": null,
         "enforcementComment": null,
@@ -174561,17 +174545,31 @@
         "amendmentType": "3"
       },
       {
-        "revisionId": "332AC0000000026_20261204_508AC0000000012",
-        "enforcedAt": "2026-12-04",
+        "revisionId": "332AC0000000026_20261124_508AC0000000012",
+        "enforcedAt": "2026-11-24",
         "promulgatedAt": "2026-03-31",
-        "scheduledEnforcedAt": "2026-12-04",
-        "enforcementComment": "経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律（令和八年法律第二十九号）附則第一条第二号に掲げる規定の施行の日",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
         "amendmentLawId": "508AC0000000012",
         "amendmentLawNum": "令和八年法律第十二号",
         "amendmentLawName": "所得税法等の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      },
+      }
+    ],
+    "current": {
+      "revisionId": "332AC0000000026_20261201_508AC0000000012",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-03-31",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "508AC0000000012",
+      "amendmentLawNum": "令和八年法律第十二号",
+      "amendmentLawName": "所得税法等の一部を改正する法律",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": [
       {
         "revisionId": "332AC0000000026_20270101_508AC0000000012",
         "enforcedAt": "2027-01-01",
@@ -177402,7 +177400,7 @@
     "titleKana": "そぜいとくべつそちほうしこうれい",
     "abbrev": "租特法施行令",
     "category": "国税",
-    "updatedAt": "2026-11-26T09:53:26+09:00",
+    "updatedAt": "2026-12-01T00:11:01+09:00",
     "promulgationDate": "1957-03-31",
     "repealStatus": "None",
     "repealDate": null,
@@ -179113,11 +179111,23 @@
         "amendmentLawName": "租税特別措置法施行令の一部を改正する政令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "332CO0000000043_20261124_508CO0000000098",
+        "enforcedAt": "2026-11-24",
+        "promulgatedAt": "2026-03-31",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508CO0000000098",
+        "amendmentLawNum": "令和八年政令第九十八号",
+        "amendmentLawName": "租税特別措置法施行令の一部を改正する政令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "332CO0000000043_20261124_508CO0000000098",
-      "enforcedAt": "2026-11-24",
+      "revisionId": "332CO0000000043_20261201_508CO0000000098",
+      "enforcedAt": "2026-12-01",
       "promulgatedAt": "2026-03-31",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
@@ -179128,18 +179138,6 @@
       "amendmentType": "3"
     },
     "future": [
-      {
-        "revisionId": "332CO0000000043_20261201_508CO0000000098",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2026-03-31",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "508CO0000000098",
-        "amendmentLawNum": "令和八年政令第九十八号",
-        "amendmentLawName": "租税特別措置法施行令の一部を改正する政令",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
       {
         "revisionId": "332CO0000000043_20270101_508CO0000000098",
         "enforcedAt": "2027-01-01",
@@ -181678,7 +181676,7 @@
     "titleKana": "しけんけんきゅうのようにきょうするげんしろとうのせっちうんてんとうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2026-07-27T09:39:31+09:00",
+    "updatedAt": "2026-12-01T00:14:24+09:00",
     "promulgationDate": "1957-12-09",
     "repealStatus": "None",
     "repealDate": null,
@@ -181865,16 +181863,28 @@
         "amendmentLawName": "原子力規制委員会の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "332M50000002083_20260710_508M60080000006",
+        "enforcedAt": "2026-07-10",
+        "promulgatedAt": "2026-07-10",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60080000006",
+        "amendmentLawNum": "令和八年原子力規制委員会規則第六号",
+        "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "332M50000002083_20260710_508M60080000006",
-      "enforcedAt": "2026-07-10",
-      "promulgatedAt": "2026-07-10",
+      "revisionId": "332M50000002083_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "508M60080000006",
-      "amendmentLawNum": "令和八年原子力規制委員会規則第六号",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
       "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -181893,7 +181903,7 @@
     "titleKana": "かくねんりょうぶっしつのしようとうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2024-06-12T10:39:33+09:00",
+    "updatedAt": "2026-12-01T00:16:42+09:00",
     "promulgationDate": "1957-12-09",
     "repealStatus": "None",
     "repealDate": null,
@@ -182116,17 +182126,29 @@
         "amendmentLawName": "原子力規制委員会の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "332M50000002084_20240530_506M60080000003",
+        "enforcedAt": "2024-05-30",
+        "promulgatedAt": "2024-05-30",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60080000003",
+        "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
+        "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "332M50000002084_20240530_506M60080000003",
-      "enforcedAt": "2024-05-30",
-      "promulgatedAt": "2024-05-30",
+      "revisionId": "332M50000002084_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60080000003",
-      "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
-      "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
+      "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -182393,13 +182415,13 @@
     "titleKana": "そぜいとくべつそちほうしこうきそく",
     "abbrev": "租特法施行規則",
     "category": "国税",
-    "updatedAt": "2026-08-17T16:42:43+09:00",
+    "updatedAt": "2026-12-01T10:18:58+09:00",
     "promulgationDate": "1957-03-31",
     "repealStatus": "None",
     "repealDate": null,
     "remainInForce": false,
     "mission": "New",
-    "currentRevisionStatus": "UnEnforced",
+    "currentRevisionStatus": "CurrentEnforced",
     "past": [
       {
         "revisionId": "332M50000040015_20170401_429M60000040024",
@@ -184140,63 +184162,63 @@
         "amendmentLawName": "租税特別措置法施行規則の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "332M50000040015_20261101_507M60000040026",
+        "enforcedAt": "2026-11-01",
+        "promulgatedAt": "2025-03-31",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "507M60000040026",
+        "amendmentLawNum": "令和七年財務省令第二十六号",
+        "amendmentLawName": "租税特別措置法施行規則等の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      },
+      {
+        "revisionId": "332M50000040015_20261120_508M60000040021",
+        "enforcedAt": "2026-11-20",
+        "promulgatedAt": "2026-03-31",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60000040021",
+        "amendmentLawNum": "令和八年財務省令第二十一号",
+        "amendmentLawName": "租税特別措置法施行規則等の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      },
+      {
+        "revisionId": "332M50000040015_20261124_508M60000040021",
+        "enforcedAt": "2026-11-24",
+        "promulgatedAt": "2026-03-31",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60000040021",
+        "amendmentLawNum": "令和八年財務省令第二十一号",
+        "amendmentLawName": "租税特別措置法施行規則等の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "332M50000040015_20261101_507M60000040026",
-      "enforcedAt": "2026-11-01",
-      "promulgatedAt": "2025-03-31",
+      "revisionId": "332M50000040015_20261201_508M60000040021",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-03-31",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "507M60000040026",
-      "amendmentLawNum": "令和七年財務省令第二十六号",
+      "amendmentLawId": "508M60000040021",
+      "amendmentLawNum": "令和八年財務省令第二十一号",
       "amendmentLawName": "租税特別措置法施行規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
     "future": [
       {
-        "revisionId": "332M50000040015_20261126_508M60000040021",
-        "enforcedAt": "2026-11-26",
-        "promulgatedAt": "2026-03-31",
-        "scheduledEnforcedAt": "2026-11-26",
-        "enforcementComment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）の施行の日",
-        "amendmentLawId": "508M60000040021",
-        "amendmentLawNum": "令和八年財務省令第二十一号",
-        "amendmentLawName": "租税特別措置法施行規則等の一部を改正する省令",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
-      {
-        "revisionId": "332M50000040015_20261201_508M60000040021",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2026-03-31",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "508M60000040021",
-        "amendmentLawNum": "令和八年財務省令第二十一号",
-        "amendmentLawName": "租税特別措置法施行規則等の一部を改正する省令",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
-      {
         "revisionId": "332M50000040015_20261203_508M60000040021",
         "enforcedAt": "2026-12-03",
         "promulgatedAt": "2026-03-31",
         "scheduledEnforcedAt": null,
         "enforcementComment": null,
-        "amendmentLawId": "508M60000040021",
-        "amendmentLawNum": "令和八年財務省令第二十一号",
-        "amendmentLawName": "租税特別措置法施行規則等の一部を改正する省令",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
-      {
-        "revisionId": "332M50000040015_20261204_508M60000040021",
-        "enforcedAt": "2026-12-04",
-        "promulgatedAt": "2026-03-31",
-        "scheduledEnforcedAt": "2026-12-04",
-        "enforcementComment": "経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律（令和八年法律第二十九号）附則第一条第二号に掲げる規定の施行の日",
         "amendmentLawId": "508M60000040021",
         "amendmentLawNum": "令和八年財務省令第二十一号",
         "amendmentLawName": "租税特別措置法施行規則等の一部を改正する省令",
@@ -186213,7 +186235,7 @@
     "titleKana": "かくげんりょうぶっしつまたはかくねんりょうぶっしつのせいれんのじぎょうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2024-06-12T10:24:26+09:00",
+    "updatedAt": "2026-12-01T00:22:18+09:00",
     "promulgationDate": "1957-12-09",
     "repealStatus": "None",
     "repealDate": null,
@@ -186352,17 +186374,29 @@
         "amendmentLawName": "原子力規制委員会の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "332M50000402001_20240530_506M60080000003",
+        "enforcedAt": "2024-05-30",
+        "promulgatedAt": "2024-05-30",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60080000003",
+        "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
+        "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "332M50000402001_20240530_506M60080000003",
-      "enforcedAt": "2024-05-30",
-      "promulgatedAt": "2024-05-30",
+      "revisionId": "332M50000402001_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60080000003",
-      "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
-      "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
+      "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -245447,7 +245481,7 @@
     "titleKana": "しょうぎょうとうききそく",
     "abbrev": null,
     "category": "民事",
-    "updatedAt": "2026-05-25T00:27:45+09:00",
+    "updatedAt": "2026-12-01T00:23:59+09:00",
     "promulgationDate": "1964-03-11",
     "repealStatus": "None",
     "repealDate": null,
@@ -245742,17 +245776,29 @@
         "amendmentLawName": "公証人法施行規則等の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "339M50000010023_20260525_508M60000010025",
+        "enforcedAt": "2026-05-25",
+        "promulgatedAt": "2026-04-03",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60000010025",
+        "amendmentLawNum": "令和八年法務省令第二十五号",
+        "amendmentLawName": "企業価値担保登記規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "339M50000010023_20260525_508M60000010025",
-      "enforcedAt": "2026-05-25",
-      "promulgatedAt": "2026-04-03",
+      "revisionId": "339M50000010023_20261201_508M60000010051",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "508M60000010025",
-      "amendmentLawNum": "令和八年法務省令第二十五号",
-      "amendmentLawName": "企業価値担保登記規則",
+      "amendmentLawId": "508M60000010051",
+      "amendmentLawNum": "令和八年法務省令第五十一号",
+      "amendmentLawName": "商業登記規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -245770,7 +245816,7 @@
     "titleKana": "かくしゅほうじんとうききそく",
     "abbrev": null,
     "category": "民事",
-    "updatedAt": "2024-10-08T17:50:39+09:00",
+    "updatedAt": "2026-12-01T00:27:34+09:00",
     "promulgationDate": "1964-03-31",
     "repealStatus": "None",
     "repealDate": null,
@@ -245825,16 +245871,28 @@
         "amendmentLawName": "不動産登記規則等の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "339M50000010046_20241001_506M60000010028",
+        "enforcedAt": "2024-10-01",
+        "promulgatedAt": "2024-04-16",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60000010028",
+        "amendmentLawNum": "令和六年法務省令第二十八号",
+        "amendmentLawName": "商業登記規則等の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "339M50000010046_20241001_506M60000010028",
-      "enforcedAt": "2024-10-01",
-      "promulgatedAt": "2024-04-16",
+      "revisionId": "339M50000010046_20261201_508M60000010051",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60000010028",
-      "amendmentLawNum": "令和六年法務省令第二十八号",
+      "amendmentLawId": "508M60000010051",
+      "amendmentLawNum": "令和八年法務省令第五十一号",
       "amendmentLawName": "商業登記規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -248514,7 +248572,7 @@
     "titleKana": "しょとくぜいほう",
     "abbrev": null,
     "category": "国税",
-    "updatedAt": "2026-10-01T03:03:11+09:00",
+    "updatedAt": "2026-12-01T00:28:20+09:00",
     "promulgationDate": "1965-03-31",
     "repealStatus": "None",
     "repealDate": null,
@@ -249361,21 +249419,19 @@
         "amendmentLawName": "所得税法等の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "340AC0000000033_20260812_508AC0000000064",
-      "enforcedAt": "2026-08-12",
-      "promulgatedAt": "2026-07-23",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "508AC0000000064",
-      "amendmentLawNum": "令和八年法律第六十四号",
-      "amendmentLawName": "金融商品取引法及び資金決済に関する法律の一部を改正する法律",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
+      {
+        "revisionId": "340AC0000000033_20260812_508AC0000000064",
+        "enforcedAt": "2026-08-12",
+        "promulgatedAt": "2026-07-23",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508AC0000000064",
+        "amendmentLawNum": "令和八年法律第六十四号",
+        "amendmentLawName": "金融商品取引法及び資金決済に関する法律の一部を改正する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      },
       {
         "revisionId": "340AC0000000033_20261001_507AC0000000070",
         "enforcedAt": "2026-10-01",
@@ -249399,19 +249455,21 @@
         "amendmentLawName": "所得税法等の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      },
-      {
-        "revisionId": "340AC0000000033_20261201_508AC0000000012",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2026-03-31",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "508AC0000000012",
-        "amendmentLawNum": "令和八年法律第十二号",
-        "amendmentLawName": "所得税法等の一部を改正する法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
+      }
+    ],
+    "current": {
+      "revisionId": "340AC0000000033_20261201_508AC0000000012",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-03-31",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "508AC0000000012",
+      "amendmentLawNum": "令和八年法律第十二号",
+      "amendmentLawName": "所得税法等の一部を改正する法律",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": [
       {
         "revisionId": "340AC0000000033_20270101_508AC0000000012",
         "enforcedAt": "2027-01-01",
@@ -251931,7 +251989,7 @@
     "titleKana": "しょとくぜいほうしこうれい",
     "abbrev": null,
     "category": "国税",
-    "updatedAt": "2026-10-27T16:34:42+09:00",
+    "updatedAt": "2026-12-01T00:32:12+09:00",
     "promulgationDate": "1965-03-31",
     "repealStatus": "None",
     "repealDate": null,
@@ -252634,11 +252692,23 @@
         "amendmentLawName": "所得税法施行令の一部を改正する政令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "340CO0000000096_20260522_508CO0000000093",
+        "enforcedAt": "2026-05-22",
+        "promulgatedAt": "2026-03-31",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508CO0000000093",
+        "amendmentLawNum": "令和八年政令第九十三号",
+        "amendmentLawName": "所得税法施行令の一部を改正する政令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "340CO0000000096_20260522_508CO0000000093",
-      "enforcedAt": "2026-05-22",
+      "revisionId": "340CO0000000096_20261201_508CO0000000093",
+      "enforcedAt": "2026-12-01",
       "promulgatedAt": "2026-03-31",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
@@ -252649,18 +252719,6 @@
       "amendmentType": "3"
     },
     "future": [
-      {
-        "revisionId": "340CO0000000096_20261201_508CO0000000093",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2026-03-31",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "508CO0000000093",
-        "amendmentLawNum": "令和八年政令第九十三号",
-        "amendmentLawName": "所得税法施行令の一部を改正する政令",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
       {
         "revisionId": "340CO0000000096_20270101_508CO0000000093",
         "enforcedAt": "2027-01-01",
@@ -255984,7 +256042,7 @@
     "titleKana": "しょとくぜいほうしこうきそく",
     "abbrev": null,
     "category": "国税",
-    "updatedAt": "2026-10-01T03:12:58+09:00",
+    "updatedAt": "2026-12-01T00:33:17+09:00",
     "promulgationDate": "1965-03-31",
     "repealStatus": "None",
     "repealDate": null,
@@ -256687,21 +256745,19 @@
         "amendmentLawName": "所得税法施行規則の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "340M50000040011_20260901_506M60000040014",
-      "enforcedAt": "2026-09-01",
-      "promulgatedAt": "2024-03-30",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "506M60000040014",
-      "amendmentLawNum": "令和六年財務省令第十四号",
-      "amendmentLawName": "所得税法施行規則の一部を改正する省令",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
+      {
+        "revisionId": "340M50000040011_20260901_506M60000040014",
+        "enforcedAt": "2026-09-01",
+        "promulgatedAt": "2024-03-30",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60000040014",
+        "amendmentLawNum": "令和六年財務省令第十四号",
+        "amendmentLawName": "所得税法施行規則の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      },
       {
         "revisionId": "340M50000040011_20261001_507M60000040018",
         "enforcedAt": "2026-10-01",
@@ -256713,19 +256769,21 @@
         "amendmentLawName": "所得税法施行規則の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      },
-      {
-        "revisionId": "340M50000040011_20261201_508M60000040017",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2026-03-31",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "508M60000040017",
-        "amendmentLawNum": "令和八年財務省令第十七号",
-        "amendmentLawName": "所得税法施行規則の一部を改正する省令",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
+      }
+    ],
+    "current": {
+      "revisionId": "340M50000040011_20261201_508M60000040017",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-03-31",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "508M60000040017",
+      "amendmentLawNum": "令和八年財務省令第十七号",
+      "amendmentLawName": "所得税法施行規則の一部を改正する省令",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": [
       {
         "revisionId": "340M50000040011_20261211_508M60000040017",
         "enforcedAt": "2026-12-11",
@@ -264758,7 +264816,7 @@
     "titleKana": "かくねんりょうぶっしつのかこうのじぎょうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2026-06-02T11:27:42+09:00",
+    "updatedAt": "2026-12-01T00:34:09+09:00",
     "promulgationDate": "1966-07-19",
     "repealStatus": "None",
     "repealDate": null,
@@ -264933,17 +264991,29 @@
         "amendmentLawName": "原子力規制委員会の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "341M50000002037_20240530_506M60080000003",
+        "enforcedAt": "2024-05-30",
+        "promulgatedAt": "2024-05-30",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60080000003",
+        "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
+        "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "341M50000002037_20240530_506M60080000003",
-      "enforcedAt": "2024-05-30",
-      "promulgatedAt": "2024-05-30",
+      "revisionId": "341M50000002037_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60080000003",
-      "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
-      "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
+      "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -303141,7 +303211,7 @@
     "titleKana": "しようずみねんりょうのさいしょりのじぎょうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2026-07-27T09:39:53+09:00",
+    "updatedAt": "2026-12-01T00:36:15+09:00",
     "promulgationDate": "1971-03-27",
     "repealStatus": "None",
     "repealDate": null,
@@ -303316,16 +303386,28 @@
         "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "346M50000002010_20260710_508M60080000006",
+        "enforcedAt": "2026-07-10",
+        "promulgatedAt": "2026-07-10",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60080000006",
+        "amendmentLawNum": "令和八年原子力規制委員会規則第六号",
+        "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "346M50000002010_20260710_508M60080000006",
-      "enforcedAt": "2026-07-10",
-      "promulgatedAt": "2026-07-10",
+      "revisionId": "346M50000002010_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "508M60080000006",
-      "amendmentLawNum": "令和八年原子力規制委員会規則第六号",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
       "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -310261,7 +310343,7 @@
     "titleKana": "おきなわのふっきにともなうほうむしょうかんけいほうれいのてきようのとくべつそちとうにかんするせいれい",
     "abbrev": null,
     "category": "司法",
-    "updatedAt": "2025-06-06T10:16:09+09:00",
+    "updatedAt": "2026-12-01T00:38:20+09:00",
     "promulgationDate": "1972-04-27",
     "repealStatus": "None",
     "repealDate": null,
@@ -310292,17 +310374,29 @@
         "amendmentLawName": "沖縄の復帰に伴う法務省関係法令の適用の特別措置等に関する政令及び沖縄弁護士に関する政令の一部を改正する政令",
         "amendmentLawNameKana": "",
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "347CO0000000095_20250601_507CO0000000193",
+        "enforcedAt": "2025-06-01",
+        "promulgatedAt": "2025-05-23",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "507CO0000000193",
+        "amendmentLawNum": "令和七年政令第百九十三号",
+        "amendmentLawName": "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "347CO0000000095_20250601_507CO0000000193",
-      "enforcedAt": "2025-06-01",
-      "promulgatedAt": "2025-05-23",
+      "revisionId": "347CO0000000095_20261201_508CO0000000253",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-08-07",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "507CO0000000193",
-      "amendmentLawNum": "令和七年政令第百九十三号",
-      "amendmentLawName": "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令",
+      "amendmentLawId": "508CO0000000253",
+      "amendmentLawNum": "令和八年政令第二百五十三号",
+      "amendmentLawName": "更生保護制度の充実を図るための保護司法等の一部を改正する法律の施行に伴う関係政令の整理に関する政令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -351550,7 +351644,7 @@
     "titleKana": "じつようはつでんようげんしろのせっちうんてんとうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2026-07-27T09:38:58+09:00",
+    "updatedAt": "2026-12-01T00:38:51+09:00",
     "promulgationDate": "1978-12-28",
     "repealStatus": "None",
     "repealDate": null,
@@ -351857,16 +351951,28 @@
         "amendmentLawName": "実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "353M50000400077_20260710_508M60080000006",
+        "enforcedAt": "2026-07-10",
+        "promulgatedAt": "2026-07-10",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60080000006",
+        "amendmentLawNum": "令和八年原子力規制委員会規則第六号",
+        "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "353M50000400077_20260710_508M60080000006",
-      "enforcedAt": "2026-07-10",
-      "promulgatedAt": "2026-07-10",
+      "revisionId": "353M50000400077_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "508M60080000006",
-      "amendmentLawNum": "令和八年原子力規制委員会規則第六号",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
       "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -352074,7 +352180,7 @@
     "titleKana": "せんぱくにせっちするげんしろけんきゅうかいはつだんかいにあるものをのぞくのせっちうんてんとうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2024-07-01T21:07:45+09:00",
+    "updatedAt": "2026-12-01T00:43:03+09:00",
     "promulgationDate": "1978-12-28",
     "repealStatus": "None",
     "repealDate": null,
@@ -352189,17 +352295,29 @@
         "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "353M50000800070_20240307_506M60080000001",
+        "enforcedAt": "2024-03-07",
+        "promulgatedAt": "2024-03-07",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60080000001",
+        "amendmentLawNum": "令和六年原子力規制委員会規則第一号",
+        "amendmentLawName": "原子力規制委員会の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "353M50000800070_20240307_506M60080000001",
-      "enforcedAt": "2024-03-07",
-      "promulgatedAt": "2024-03-07",
+      "revisionId": "353M50000800070_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60080000001",
-      "amendmentLawNum": "令和六年原子力規制委員会規則第一号",
-      "amendmentLawName": "原子力規制委員会の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する規則",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
+      "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -391962,7 +392080,7 @@
     "titleKana": "かくねんりょうぶっしつまたはかくねんりょうぶっしつによつておせんされたもののだいにしゅはいきぶつまいせつのじぎょうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2024-06-12T10:31:01+09:00",
+    "updatedAt": "2026-12-01T00:45:03+09:00",
     "promulgationDate": "1988-01-13",
     "repealStatus": "None",
     "repealDate": null,
@@ -392161,17 +392279,29 @@
         "amendmentLawName": "原子力規制委員会の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "363M50000002001_20240530_506M60080000003",
+        "enforcedAt": "2024-05-30",
+        "promulgatedAt": "2024-05-30",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60080000003",
+        "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
+        "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "363M50000002001_20240530_506M60080000003",
-      "enforcedAt": "2024-05-30",
-      "promulgatedAt": "2024-05-30",
+      "revisionId": "363M50000002001_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60080000003",
-      "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
-      "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
+      "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -392270,7 +392400,7 @@
     "titleKana": "かくねんりょうぶっしつまたはかくねんりょうぶっしつによつておせんされたもののはいきぶつかんりのじぎょうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2024-06-12T10:32:53+09:00",
+    "updatedAt": "2026-12-01T00:47:26+09:00",
     "promulgationDate": "1988-11-07",
     "repealStatus": "None",
     "repealDate": null,
@@ -392445,17 +392575,29 @@
         "amendmentLawName": "原子力規制委員会の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "363M50000002047_20240530_506M60080000003",
+        "enforcedAt": "2024-05-30",
+        "promulgatedAt": "2024-05-30",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60080000003",
+        "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
+        "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "363M50000002047_20240530_506M60080000003",
-      "enforcedAt": "2024-05-30",
-      "promulgatedAt": "2024-05-30",
+      "revisionId": "363M50000002047_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60080000003",
-      "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
-      "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
+      "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -399488,7 +399630,7 @@
     "titleKana": "こくみんねんきんききんれい",
     "abbrev": null,
     "category": "社会保険",
-    "updatedAt": "2025-05-01T01:57:59+09:00",
+    "updatedAt": "2026-12-01T00:49:32+09:00",
     "promulgationDate": "1990-10-05",
     "repealStatus": "None",
     "repealDate": null,
@@ -399567,34 +399709,33 @@
         "amendmentLawName": "金融商品取引法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "402CO0000000304_20250501_507CO0000000101",
-      "enforcedAt": "2025-05-01",
-      "promulgatedAt": "2025-03-28",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "507CO0000000101",
-      "amendmentLawNum": "令和七年政令第百一号",
-      "amendmentLawName": "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
       {
-        "revisionId": "402CO0000000304_20261201_507CO0000000442",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2025-12-24",
+        "revisionId": "402CO0000000304_20250501_507CO0000000101",
+        "enforcedAt": "2025-05-01",
+        "promulgatedAt": "2025-03-28",
         "scheduledEnforcedAt": null,
         "enforcementComment": null,
-        "amendmentLawId": "507CO0000000442",
-        "amendmentLawNum": "令和七年政令第四百四十二号",
-        "amendmentLawName": "国民年金基金令等の一部を改正する政令",
+        "amendmentLawId": "507CO0000000101",
+        "amendmentLawNum": "令和七年政令第百一号",
+        "amendmentLawName": "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "402CO0000000304_20261201_507CO0000000442",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2025-12-24",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "507CO0000000442",
+      "amendmentLawNum": "令和七年政令第四百四十二号",
+      "amendmentLawName": "国民年金基金令等の一部を改正する政令",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "402CO0000000366",
@@ -430467,7 +430608,7 @@
     "titleKana": "こうせいほごじぎょうほう",
     "abbrev": null,
     "category": "刑事",
-    "updatedAt": "2025-06-01T17:48:51+09:00",
+    "updatedAt": "2026-12-01T00:50:37+09:00",
     "promulgationDate": "1995-05-08",
     "repealStatus": "None",
     "repealDate": null,
@@ -430546,34 +430687,33 @@
         "amendmentLawName": "困難な問題を抱える女性への支援に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "407AC0000000086_20250601_504AC0000000067",
-      "enforcedAt": "2025-06-01",
-      "promulgatedAt": "2022-06-17",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "504AC0000000067",
-      "amendmentLawNum": "令和四年法律第六十七号",
-      "amendmentLawName": "刑法等の一部を改正する法律",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
       {
-        "revisionId": "407AC0000000086_20261209_507AC0000000082",
-        "enforcedAt": "2026-12-09",
-        "promulgatedAt": "2025-12-10",
-        "scheduledEnforcedAt": "2026-12-09",
-        "enforcementComment": "公布の日から起算して一年を超えない範囲内において政令で定める日",
-        "amendmentLawId": "507AC0000000082",
-        "amendmentLawNum": "令和七年法律第八十二号",
-        "amendmentLawName": "更生保護制度の充実を図るための保護司法等の一部を改正する法律",
+        "revisionId": "407AC0000000086_20250601_504AC0000000067",
+        "enforcedAt": "2025-06-01",
+        "promulgatedAt": "2022-06-17",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "504AC0000000067",
+        "amendmentLawNum": "令和四年法律第六十七号",
+        "amendmentLawName": "刑法等の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "407AC0000000086_20261201_507AC0000000082",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2025-12-10",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "507AC0000000082",
+      "amendmentLawNum": "令和七年法律第八十二号",
+      "amendmentLawName": "更生保護制度の充実を図るための保護司法等の一部を改正する法律",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "407AC0000000100",
@@ -452839,7 +452979,7 @@
     "titleKana": "しゅびょうほう",
     "abbrev": null,
     "category": "農業",
-    "updatedAt": "2026-07-31T14:46:57+09:00",
+    "updatedAt": "2026-12-01T00:51:39+09:00",
     "promulgationDate": "1998-05-29",
     "repealStatus": "None",
     "repealDate": null,
@@ -453014,24 +453154,10 @@
         "amendmentLawName": "民事訴訟法等の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "410AC0000000083_20260724_508AC0000000072",
-      "enforcedAt": "2026-07-24",
-      "promulgatedAt": "2026-07-24",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "508AC0000000072",
-      "amendmentLawNum": "令和八年法律第七十二号",
-      "amendmentLawName": "種苗法の一部を改正する法律",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
       {
-        "revisionId": "410AC0000000083_20261201_508AC0000000072",
-        "enforcedAt": "2026-12-01",
+        "revisionId": "410AC0000000083_20260724_508AC0000000072",
+        "enforcedAt": "2026-07-24",
         "promulgatedAt": "2026-07-24",
         "scheduledEnforcedAt": null,
         "enforcementComment": null,
@@ -453041,7 +453167,20 @@
         "amendmentLawNameKana": null,
         "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "410AC0000000083_20261201_508AC0000000072",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-07-24",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "508AC0000000072",
+      "amendmentLawNum": "令和八年法律第七十二号",
+      "amendmentLawName": "種苗法の一部を改正する法律",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "410AC0000000090",
@@ -460189,7 +460328,7 @@
     "titleKana": "とくていもくてきかいしゃとうききそく",
     "abbrev": null,
     "category": "金融・保険",
-    "updatedAt": "2024-10-09T08:57:52+09:00",
+    "updatedAt": "2026-12-01T00:53:37+09:00",
     "promulgationDate": "1998-08-07",
     "repealStatus": "None",
     "repealDate": null,
@@ -460244,16 +460383,28 @@
         "amendmentLawName": "不動産登記規則等の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "410M50000010037_20241001_506M60000010028",
+        "enforcedAt": "2024-10-01",
+        "promulgatedAt": "2024-04-16",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60000010028",
+        "amendmentLawNum": "令和六年法務省令第二十八号",
+        "amendmentLawName": "商業登記規則等の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "410M50000010037_20241001_506M60000010028",
-      "enforcedAt": "2024-10-01",
-      "promulgatedAt": "2024-04-16",
+      "revisionId": "410M50000010037_20261201_508M60000010051",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60000010028",
-      "amendmentLawNum": "令和六年法務省令第二十八号",
+      "amendmentLawId": "508M60000010051",
+      "amendmentLawNum": "令和八年法務省令第五十一号",
       "amendmentLawName": "商業登記規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -460403,7 +460554,7 @@
     "titleKana": "とうしじぎょうゆうげんせきにんくみあいけいやくおよびゆうげんせきにんじぎょうくみあいけいやくとうききそく",
     "abbrev": null,
     "category": "産業通則",
-    "updatedAt": "2026-02-02T00:05:29+09:00",
+    "updatedAt": "2026-12-01T00:54:22+09:00",
     "promulgationDate": "1998-10-20",
     "repealStatus": "None",
     "repealDate": null,
@@ -460482,16 +460633,28 @@
         "amendmentLawName": "商業登記規則等の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "410M50000010047_20260202_508M60000010002",
+        "enforcedAt": "2026-02-02",
+        "promulgatedAt": "2026-01-16",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60000010002",
+        "amendmentLawNum": "令和八年法務省令第二号",
+        "amendmentLawName": "商業登記規則等の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "410M50000010047_20260202_508M60000010002",
-      "enforcedAt": "2026-02-02",
-      "promulgatedAt": "2026-01-16",
+      "revisionId": "410M50000010047_20261201_508M60000010051",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "508M60000010002",
-      "amendmentLawNum": "令和八年法務省令第二号",
+      "amendmentLawId": "508M60000010051",
+      "amendmentLawNum": "令和八年法務省令第五十一号",
       "amendmentLawName": "商業登記規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -460510,7 +460673,7 @@
     "titleKana": "とうしほうじんとうききそく",
     "abbrev": null,
     "category": "金融・保険",
-    "updatedAt": "2024-10-09T08:59:17+09:00",
+    "updatedAt": "2026-12-01T00:55:23+09:00",
     "promulgationDate": "1998-11-27",
     "repealStatus": "None",
     "repealDate": null,
@@ -460577,16 +460740,28 @@
         "amendmentLawName": "不動産登記規則等の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "410M50000010051_20241001_506M60000010028",
+        "enforcedAt": "2024-10-01",
+        "promulgatedAt": "2024-04-16",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60000010028",
+        "amendmentLawNum": "令和六年法務省令第二十八号",
+        "amendmentLawName": "商業登記規則等の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "410M50000010051_20241001_506M60000010028",
-      "enforcedAt": "2024-10-01",
-      "promulgatedAt": "2024-04-16",
+      "revisionId": "410M50000010051_20261201_508M60000010051",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60000010028",
-      "amendmentLawNum": "令和六年法務省令第二十八号",
+      "amendmentLawId": "508M60000010051",
+      "amendmentLawNum": "令和八年法務省令第五十一号",
       "amendmentLawName": "商業登記規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -475151,7 +475326,7 @@
     "titleKana": "こくりつけんきゅうかいはつほうじんのうぎょうしょくひんさんぎょうぎじゅつそうごうけんきゅうきこうほう",
     "abbrev": "農研機構法",
     "category": "行政組織",
-    "updatedAt": "2025-10-01T07:46:08+09:00",
+    "updatedAt": "2026-12-01T00:56:15+09:00",
     "promulgationDate": "1999-12-22",
     "repealStatus": "None",
     "repealDate": null,
@@ -475254,21 +475429,46 @@
         "amendmentLawName": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "411AC0000000192_20251001_507AC0000000069",
+        "enforcedAt": "2025-10-01",
+        "promulgatedAt": "2025-06-18",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "507AC0000000069",
+        "amendmentLawNum": "令和七年法律第六十九号",
+        "amendmentLawName": "食品等の流通の合理化及び取引の適正化に関する法律及び卸売市場法の一部を改正する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "411AC0000000192_20251001_507AC0000000069",
-      "enforcedAt": "2025-10-01",
-      "promulgatedAt": "2025-06-18",
+      "revisionId": "411AC0000000192_20261201_508AC0000000072",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-07-24",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "507AC0000000069",
-      "amendmentLawNum": "令和七年法律第六十九号",
-      "amendmentLawName": "食品等の流通の合理化及び取引の適正化に関する法律及び卸売市場法の一部を改正する法律",
+      "amendmentLawId": "508AC0000000072",
+      "amendmentLawNum": "令和八年法律第七十二号",
+      "amendmentLawName": "種苗法の一部を改正する法律",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
-    "future": []
+    "future": [
+      {
+        "revisionId": "411AC0000000192_20270123_508AC0000000071",
+        "enforcedAt": "2027-01-23",
+        "promulgatedAt": "2026-07-24",
+        "scheduledEnforcedAt": "2027-01-23",
+        "enforcementComment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+        "amendmentLawId": "508AC0000000071",
+        "amendmentLawNum": "令和八年法律第七十一号",
+        "amendmentLawName": "重要品種の育成及びその種苗の生産の振興に関する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      }
+    ]
   },
   {
     "lawId": "411AC0000000197",
@@ -490532,7 +490732,7 @@
     "titleKana": "そうむしょうそしきれい",
     "abbrev": null,
     "category": "行政組織",
-    "updatedAt": "2026-11-02T01:06:02+09:00",
+    "updatedAt": "2026-12-01T00:56:34+09:00",
     "promulgationDate": "2000-06-07",
     "repealStatus": "None",
     "repealDate": null,
@@ -491079,21 +491279,19 @@
         "amendmentLawName": "電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "412CO0000000246_20260804_508CO0000000242",
-      "enforcedAt": "2026-08-04",
-      "promulgatedAt": "2026-07-31",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "508CO0000000242",
-      "amendmentLawNum": "令和八年政令第二百四十二号",
-      "amendmentLawName": "総務省組織令の一部を改正する政令",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
+      {
+        "revisionId": "412CO0000000246_20260804_508CO0000000242",
+        "enforcedAt": "2026-08-04",
+        "promulgatedAt": "2026-07-31",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508CO0000000242",
+        "amendmentLawNum": "令和八年政令第二百四十二号",
+        "amendmentLawName": "総務省組織令の一部を改正する政令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      },
       {
         "revisionId": "412CO0000000246_20261102_508CO0000000305",
         "enforcedAt": "2026-11-02",
@@ -491106,7 +491304,20 @@
         "amendmentLawNameKana": null,
         "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "412CO0000000246_20261201_508CO0000000339",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "508CO0000000339",
+      "amendmentLawNum": "令和八年政令第三百三十九号",
+      "amendmentLawName": "総務省組織令の一部を改正する政令",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "412CO0000000248",
@@ -499949,7 +500160,7 @@
     "titleKana": "けんきゅうかいはつだんかいはつでんようげんしろのせっちうんてんとうにかんするきそく",
     "abbrev": "研開炉規則",
     "category": "工業",
-    "updatedAt": "2026-07-27T09:40:14+09:00",
+    "updatedAt": "2026-12-01T01:03:38+09:00",
     "promulgationDate": "2000-11-06",
     "repealStatus": "None",
     "repealDate": null,
@@ -500196,16 +500407,28 @@
         "amendmentLawName": "実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "412M50000002122_20260710_508M60080000006",
+        "enforcedAt": "2026-07-10",
+        "promulgatedAt": "2026-07-10",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60080000006",
+        "amendmentLawNum": "令和八年原子力規制委員会規則第六号",
+        "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "412M50000002122_20260710_508M60080000006",
-      "enforcedAt": "2026-07-10",
-      "promulgatedAt": "2026-07-10",
+      "revisionId": "412M50000002122_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "508M60080000006",
-      "amendmentLawNum": "令和八年原子力規制委員会規則第六号",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
       "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -501758,7 +501981,7 @@
     "titleKana": "でんきつうしんかいせんによるとうきじょうほうのていきょうにかんするほうりつせこうきそく",
     "abbrev": null,
     "category": "民事",
-    "updatedAt": "2024-10-09T09:21:19+09:00",
+    "updatedAt": "2026-12-01T01:06:56+09:00",
     "promulgationDate": "2000-05-15",
     "repealStatus": "None",
     "repealDate": null,
@@ -501849,16 +502072,28 @@
         "amendmentLawName": "不動産登記規則等の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "412M50000010028_20241001_506M60000010028",
+        "enforcedAt": "2024-10-01",
+        "promulgatedAt": "2024-04-16",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60000010028",
+        "amendmentLawNum": "令和六年法務省令第二十八号",
+        "amendmentLawName": "商業登記規則等の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "412M50000010028_20241001_506M60000010028",
-      "enforcedAt": "2024-10-01",
-      "promulgatedAt": "2024-04-16",
+      "revisionId": "412M50000010028_20261201_508M60000010051",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60000010028",
-      "amendmentLawNum": "令和六年法務省令第二十八号",
+      "amendmentLawId": "508M60000010051",
+      "amendmentLawNum": "令和八年法務省令第五十一号",
       "amendmentLawName": "商業登記規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -503637,7 +503872,7 @@
     "titleKana": "しようずみねんりょうのちょぞうのじぎょうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2024-11-11T16:14:05+09:00",
+    "updatedAt": "2026-12-01T01:08:03+09:00",
     "promulgationDate": "2000-06-16",
     "repealStatus": "None",
     "repealDate": null,
@@ -503812,17 +504047,29 @@
         "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "412M50000400112_20241015_506M60080000005",
+        "enforcedAt": "2024-10-15",
+        "promulgatedAt": "2024-10-15",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60080000005",
+        "amendmentLawNum": "令和六年原子力規制委員会規則第五号",
+        "amendmentLawName": "実用発電用原子炉の設置、運転等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "412M50000400112_20241015_506M60080000005",
-      "enforcedAt": "2024-10-15",
-      "promulgatedAt": "2024-10-15",
+      "revisionId": "412M50000400112_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60080000005",
-      "amendmentLawNum": "令和六年原子力規制委員会規則第五号",
-      "amendmentLawName": "実用発電用原子炉の設置、運転等に関する規則等の一部を改正する規則",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
+      "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -508779,7 +509026,7 @@
     "titleKana": "かくていきゅうふきぎょうねんきんほう",
     "abbrev": "ＤＢ法",
     "category": "社会保険",
-    "updatedAt": "2026-04-02T17:41:37+09:00",
+    "updatedAt": "2026-12-01T01:10:12+09:00",
     "promulgationDate": "2001-06-15",
     "repealStatus": "None",
     "repealDate": null,
@@ -508978,11 +509225,23 @@
         "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "413AC0000000050_20260401_507AC0000000074",
+        "enforcedAt": "2026-04-01",
+        "promulgatedAt": "2025-06-20",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "507AC0000000074",
+        "amendmentLawNum": "令和七年法律第七十四号",
+        "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "413AC0000000050_20260401_507AC0000000074",
-      "enforcedAt": "2026-04-01",
+      "revisionId": "413AC0000000050_20261201_507AC0000000074",
+      "enforcedAt": "2026-12-01",
       "promulgatedAt": "2025-06-20",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
@@ -508993,18 +509252,6 @@
       "amendmentType": "3"
     },
     "future": [
-      {
-        "revisionId": "413AC0000000050_20261201_507AC0000000074",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2025-06-20",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "507AC0000000074",
-        "amendmentLawNum": "令和七年法律第七十四号",
-        "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
       {
         "revisionId": "413AC0000000050_20280401_507AC0000000074",
         "enforcedAt": "2028-04-01",
@@ -509690,7 +509937,7 @@
     "titleKana": "かくていきょしゅつねんきんほう",
     "abbrev": "日本版４０１ｋ法,ＤＣ法",
     "category": "社会保険",
-    "updatedAt": "2026-04-02T17:42:51+09:00",
+    "updatedAt": "2026-12-01T01:10:36+09:00",
     "promulgationDate": "2001-06-29",
     "repealStatus": "None",
     "repealDate": null,
@@ -509865,11 +510112,23 @@
         "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "413AC0000000088_20260401_507AC0000000074",
+        "enforcedAt": "2026-04-01",
+        "promulgatedAt": "2025-06-20",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "507AC0000000074",
+        "amendmentLawNum": "令和七年法律第七十四号",
+        "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "413AC0000000088_20260401_507AC0000000074",
-      "enforcedAt": "2026-04-01",
+      "revisionId": "413AC0000000088_20261201_507AC0000000074",
+      "enforcedAt": "2026-12-01",
       "promulgatedAt": "2025-06-20",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
@@ -509880,18 +510139,6 @@
       "amendmentType": "3"
     },
     "future": [
-      {
-        "revisionId": "413AC0000000088_20261201_507AC0000000074",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2025-06-20",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "507AC0000000074",
-        "amendmentLawNum": "令和七年法律第七十四号",
-        "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
       {
         "revisionId": "413AC0000000088_20300619_507AC0000000074",
         "enforcedAt": "2030-06-19",
@@ -513226,7 +513473,7 @@
     "titleKana": "かくていきょしゅつねんきんほうせこうれい",
     "abbrev": "日本版４０１ｋ法施行令,ＤＣ法施行令",
     "category": "社会保険",
-    "updatedAt": "2026-10-01T04:45:42+09:00",
+    "updatedAt": "2026-12-01T01:10:58+09:00",
     "promulgationDate": "2001-07-23",
     "repealStatus": "None",
     "repealDate": null,
@@ -513485,21 +513732,19 @@
         "amendmentLawName": "確定拠出年金法施行令の一部を改正する政令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "413CO0000000248_20260525_507CO0000000244",
-      "enforcedAt": "2026-05-25",
-      "promulgatedAt": "2025-07-02",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "507CO0000000244",
-      "amendmentLawNum": "令和七年政令第二百四十四号",
-      "amendmentLawName": "事業性融資の推進等に関する法律の施行に伴う関係政令の整備及び経過措置に関する政令",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
+      {
+        "revisionId": "413CO0000000248_20260525_507CO0000000244",
+        "enforcedAt": "2026-05-25",
+        "promulgatedAt": "2025-07-02",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "507CO0000000244",
+        "amendmentLawNum": "令和七年政令第二百四十四号",
+        "amendmentLawName": "事業性融資の推進等に関する法律の施行に伴う関係政令の整備及び経過措置に関する政令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      },
       {
         "revisionId": "413CO0000000248_20261001_508CO0000000153",
         "enforcedAt": "2026-10-01",
@@ -513511,20 +513756,21 @@
         "amendmentLawName": "子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      },
-      {
-        "revisionId": "413CO0000000248_20261201_507CO0000000442",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2025-12-24",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "507CO0000000442",
-        "amendmentLawNum": "令和七年政令第四百四十二号",
-        "amendmentLawName": "国民年金基金令等の一部を改正する政令",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "413CO0000000248_20261201_507CO0000000442",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2025-12-24",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "507CO0000000442",
+      "amendmentLawNum": "令和七年政令第四百四十二号",
+      "amendmentLawName": "国民年金基金令等の一部を改正する政令",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "413CO0000000250",
@@ -518751,7 +518997,7 @@
     "titleKana": "ざいむしょうそしききそく",
     "abbrev": null,
     "category": "行政組織",
-    "updatedAt": "2026-10-01T19:41:20+09:00",
+    "updatedAt": "2026-11-30T13:13:48+09:00",
     "promulgationDate": "2001-01-06",
     "repealStatus": "None",
     "repealDate": null,
@@ -523815,7 +524061,7 @@
     "titleKana": "かくていきょしゅつねんきんほうせこうきそく",
     "abbrev": "日本版４０１ｋ法施行規則,ＤＣ法施行規則",
     "category": "社会保険",
-    "updatedAt": "2026-11-19T11:24:31+09:00",
+    "updatedAt": "2026-12-01T01:14:34+09:00",
     "promulgationDate": "2001-07-23",
     "repealStatus": "None",
     "repealDate": null,
@@ -524134,34 +524380,33 @@
         "amendmentLawName": "国民年金基金規則等の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "413M60000100175_20260401_507M60000100110",
-      "enforcedAt": "2026-04-01",
-      "promulgatedAt": "2025-10-31",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "507M60000100110",
-      "amendmentLawNum": "令和七年厚生労働省令第百十号",
-      "amendmentLawName": "確定拠出年金法施行規則の一部を改正する省令",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
       {
-        "revisionId": "413M60000100175_20261201_508M60000100111",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2026-06-30",
+        "revisionId": "413M60000100175_20260401_507M60000100110",
+        "enforcedAt": "2026-04-01",
+        "promulgatedAt": "2025-10-31",
         "scheduledEnforcedAt": null,
         "enforcementComment": null,
-        "amendmentLawId": "508M60000100111",
-        "amendmentLawNum": "令和八年厚生労働省令第百十一号",
-        "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係省令の整備等及び経過措置に関する省令",
+        "amendmentLawId": "507M60000100110",
+        "amendmentLawNum": "令和七年厚生労働省令第百十号",
+        "amendmentLawName": "確定拠出年金法施行規則の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "413M60000100175_20261201_508M60000100111",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-06-30",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "508M60000100111",
+      "amendmentLawNum": "令和八年厚生労働省令第百十一号",
+      "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係省令の整備等及び経過措置に関する省令",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "413M60000100191",
@@ -524395,7 +524640,7 @@
     "titleKana": "かくていきょしゅつねんきんうんえいかんりきかんにかんするめいれい",
     "abbrev": null,
     "category": "社会保険",
-    "updatedAt": "2025-06-16T09:58:25+09:00",
+    "updatedAt": "2026-12-01T01:18:25+09:00",
     "promulgationDate": "2001-07-23",
     "repealStatus": "None",
     "repealDate": null,
@@ -524534,16 +524779,28 @@
         "amendmentLawName": "確定拠出年金運営管理機関に関する命令の一部を改正する命令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "413M60000102006_20250601_507M60000102007",
+        "enforcedAt": "2025-06-01",
+        "promulgatedAt": "2025-05-30",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "507M60000102007",
+        "amendmentLawNum": "令和七年内閣府・厚生労働省令第七号",
+        "amendmentLawName": "確定拠出年金運営管理機関に関する命令の一部を改正する命令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "413M60000102006_20250601_507M60000102007",
-      "enforcedAt": "2025-06-01",
-      "promulgatedAt": "2025-05-30",
+      "revisionId": "413M60000102006_20261201_508M60000102010",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-06-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "507M60000102007",
-      "amendmentLawNum": "令和七年内閣府・厚生労働省令第七号",
+      "amendmentLawId": "508M60000102010",
+      "amendmentLawNum": "令和八年内閣府・厚生労働省令第十号",
       "amendmentLawName": "確定拠出年金運営管理機関に関する命令の一部を改正する命令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -539658,7 +539915,7 @@
     "titleKana": "みんかんじぎょうしゃによるしんしょのそうたつにかんするほうりつ",
     "abbrev": "信書便法",
     "category": "郵務",
-    "updatedAt": "2026-06-19T10:23:05+09:00",
+    "updatedAt": "2026-12-01T01:20:07+09:00",
     "promulgationDate": "2002-07-31",
     "repealStatus": "None",
     "repealDate": null,
@@ -539761,11 +540018,23 @@
         "amendmentLawName": "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "414AC0000000099_20260619_508AC0000000042",
+        "enforcedAt": "2026-06-19",
+        "promulgatedAt": "2026-06-19",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508AC0000000042",
+        "amendmentLawNum": "令和八年法律第四十二号",
+        "amendmentLawName": "郵便法及び民間事業者による信書の送達に関する法律の一部を改正する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "414AC0000000099_20260619_508AC0000000042",
-      "enforcedAt": "2026-06-19",
+      "revisionId": "414AC0000000099_20261201_508AC0000000042",
+      "enforcedAt": "2026-12-01",
       "promulgatedAt": "2026-06-19",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
@@ -539775,20 +540044,7 @@
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
-    "future": [
-      {
-        "revisionId": "414AC0000000099_20261218_508AC0000000042",
-        "enforcedAt": "2026-12-18",
-        "promulgatedAt": "2026-06-19",
-        "scheduledEnforcedAt": "2026-12-18",
-        "enforcementComment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
-        "amendmentLawId": "508AC0000000042",
-        "amendmentLawNum": "令和八年法律第四十二号",
-        "amendmentLawName": "郵便法及び民間事業者による信書の送達に関する法律の一部を改正する法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      }
-    ]
+    "future": []
   },
   {
     "lawId": "414AC0000000103",
@@ -551461,24 +551717,49 @@
     "titleKana": "こじんむけこくさいのはっこうとうにかんするしょうれい",
     "abbrev": null,
     "category": "国債",
-    "updatedAt": "2023-11-14T11:16:02+09:00",
+    "updatedAt": "2026-12-01T01:21:24+09:00",
     "promulgationDate": "2002-12-06",
     "repealStatus": "None",
     "repealDate": null,
     "remainInForce": false,
     "mission": "New",
     "currentRevisionStatus": "CurrentEnforced",
-    "past": [],
+    "past": [
+      {
+        "revisionId": "414M60000040068_20160401_428M60000040034",
+        "enforcedAt": "2016-04-01",
+        "promulgatedAt": "2016-04-01",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "428M60000040034",
+        "amendmentLawNum": "平成二十八年財務省令第三十四号",
+        "amendmentLawName": null,
+        "amendmentLawNameKana": "",
+        "amendmentType": "3"
+      },
+      {
+        "revisionId": "414M60000040068_20160401_428M60000040013",
+        "enforcedAt": "2016-04-01",
+        "promulgatedAt": "2016-03-25",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "428M60000040013",
+        "amendmentLawNum": "平成二十八年財務省令第十三号",
+        "amendmentLawName": null,
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      }
+    ],
     "current": {
-      "revisionId": "414M60000040068_20160401_428M60000040034",
-      "enforcedAt": "2016-04-01",
-      "promulgatedAt": "2016-04-01",
+      "revisionId": "414M60000040068_20261201_508M60000040057",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-08-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "428M60000040034",
-      "amendmentLawNum": "平成二十八年財務省令第三十四号",
-      "amendmentLawName": null,
-      "amendmentLawNameKana": "",
+      "amendmentLawId": "508M60000040057",
+      "amendmentLawNum": "令和八年財務省令第五十七号",
+      "amendmentLawName": "個人向け国債の発行等に関する省令の一部を改正する省令",
+      "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
     "future": []
@@ -568091,7 +568372,7 @@
     "titleKana": "ゆうびんほうせこうきそく",
     "abbrev": null,
     "category": "郵務",
-    "updatedAt": "2026-05-21T02:26:49+09:00",
+    "updatedAt": "2026-12-01T01:21:41+09:00",
     "promulgationDate": "2003-01-14",
     "repealStatus": "None",
     "repealDate": null,
@@ -568254,17 +568535,29 @@
         "amendmentLawName": "郵便法施行規則の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "415M60000008005_20260521_508M60000008058",
+        "enforcedAt": "2026-05-21",
+        "promulgatedAt": "2026-04-02",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60000008058",
+        "amendmentLawNum": "令和八年総務省令第五十八号",
+        "amendmentLawName": "郵便法施行規則の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "415M60000008005_20260521_508M60000008058",
-      "enforcedAt": "2026-05-21",
-      "promulgatedAt": "2026-04-02",
+      "revisionId": "415M60000008005_20261201_508M60000008124",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "508M60000008058",
-      "amendmentLawNum": "令和八年総務省令第五十八号",
-      "amendmentLawName": "郵便法施行規則の一部を改正する省令",
+      "amendmentLawId": "508M60000008124",
+      "amendmentLawNum": "令和八年総務省令第百二十四号",
+      "amendmentLawName": "郵便法施行規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -568282,7 +568575,7 @@
     "titleKana": "こくさいゆうびんきそく",
     "abbrev": null,
     "category": "郵務",
-    "updatedAt": "2024-04-01T04:21:25+09:00",
+    "updatedAt": "2026-12-01T01:23:36+09:00",
     "promulgationDate": "2003-01-14",
     "repealStatus": "None",
     "repealDate": null,
@@ -568313,17 +568606,29 @@
         "amendmentLawName": "郵便法施行規則及び国際郵便規則の一部を改正する省令",
         "amendmentLawNameKana": "",
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "415M60000008006_20240401_505M60000008101",
+        "enforcedAt": "2024-04-01",
+        "promulgatedAt": "2023-12-27",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "505M60000008101",
+        "amendmentLawNum": "令和五年総務省令第百一号",
+        "amendmentLawName": "郵便法施行規則及び国際郵便規則の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "415M60000008006_20240401_505M60000008101",
-      "enforcedAt": "2024-04-01",
-      "promulgatedAt": "2023-12-27",
+      "revisionId": "415M60000008006_20261201_508M60000008124",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "505M60000008101",
-      "amendmentLawNum": "令和五年総務省令第百一号",
-      "amendmentLawName": "郵便法施行規則及び国際郵便規則の一部を改正する省令",
+      "amendmentLawId": "508M60000008124",
+      "amendmentLawNum": "令和八年総務省令第百二十四号",
+      "amendmentLawName": "郵便法施行規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -568388,7 +568693,7 @@
     "titleKana": "みんかんじぎょうしゃによるしんしょのそうたつにかんするほうりつせこうきそく",
     "abbrev": "信書便法施行規則",
     "category": "郵務",
-    "updatedAt": "2024-06-19T13:38:48+09:00",
+    "updatedAt": "2026-12-01T01:24:06+09:00",
     "promulgationDate": "2003-01-24",
     "repealStatus": "None",
     "repealDate": null,
@@ -568515,17 +568820,29 @@
         "amendmentLawName": "民間事業者による信書の送達に関する法律施行規則の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "415M60000008027_20240613_506M60000008064",
+        "enforcedAt": "2024-06-13",
+        "promulgatedAt": "2024-06-13",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60000008064",
+        "amendmentLawNum": "令和六年総務省令第六十四号",
+        "amendmentLawName": "民間事業者による信書の送達に関する法律施行規則の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "415M60000008027_20240613_506M60000008064",
-      "enforcedAt": "2024-06-13",
-      "promulgatedAt": "2024-06-13",
+      "revisionId": "415M60000008027_20261201_508M60000008124",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60000008064",
-      "amendmentLawNum": "令和六年総務省令第六十四号",
-      "amendmentLawName": "民間事業者による信書の送達に関する法律施行規則の一部を改正する省令",
+      "amendmentLawId": "508M60000008124",
+      "amendmentLawNum": "令和八年総務省令第百二十四号",
+      "amendmentLawName": "郵便法施行規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -581898,7 +582215,7 @@
     "titleKana": "こうえきつうほうしゃほごほう",
     "abbrev": null,
     "category": "労働",
-    "updatedAt": "2026-11-02T01:33:51+09:00",
+    "updatedAt": "2026-12-01T01:25:41+09:00",
     "promulgationDate": "2004-06-18",
     "repealStatus": "None",
     "repealDate": null,
@@ -581989,21 +582306,19 @@
         "amendmentLawName": "公益通報者保護法の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "416AC0000000122_20260717_508AC0000000062",
-      "enforcedAt": "2026-07-17",
-      "promulgatedAt": "2026-07-17",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "508AC0000000062",
-      "amendmentLawNum": "令和八年法律第六十二号",
-      "amendmentLawName": "防災庁設置法の施行に伴う関係法律の整備等に関する法律",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
+      {
+        "revisionId": "416AC0000000122_20260717_508AC0000000062",
+        "enforcedAt": "2026-07-17",
+        "promulgatedAt": "2026-07-17",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508AC0000000062",
+        "amendmentLawNum": "令和八年法律第六十二号",
+        "amendmentLawName": "防災庁設置法の施行に伴う関係法律の整備等に関する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      },
       {
         "revisionId": "416AC0000000122_20261102_508AC0000000062",
         "enforcedAt": "2026-11-02",
@@ -582015,20 +582330,21 @@
         "amendmentLawName": "防災庁設置法の施行に伴う関係法律の整備等に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      },
-      {
-        "revisionId": "416AC0000000122_20261201_507AC0000000062",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2025-06-11",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "507AC0000000062",
-        "amendmentLawNum": "令和七年法律第六十二号",
-        "amendmentLawName": "公益通報者保護法の一部を改正する法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "416AC0000000122_20261201_507AC0000000062",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2025-06-11",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "507AC0000000062",
+      "amendmentLawNum": "令和七年法律第六十二号",
+      "amendmentLawName": "公益通報者保護法の一部を改正する法律",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "416AC0000000123",
@@ -599688,7 +600004,7 @@
     "titleKana": "ゆうせいみんえいかほう",
     "abbrev": null,
     "category": "郵務",
-    "updatedAt": "2026-08-12T00:27:15+09:00",
+    "updatedAt": "2026-12-01T01:26:58+09:00",
     "promulgationDate": "2005-10-21",
     "repealStatus": "None",
     "repealDate": null,
@@ -599851,21 +600167,19 @@
         "amendmentLawName": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "417AC0000000097_20260625_508AC1000000050",
-      "enforcedAt": "2026-06-25",
-      "promulgatedAt": "2026-06-25",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "508AC1000000050",
-      "amendmentLawNum": "令和八年法律第五十号",
-      "amendmentLawName": "郵政民営化法等の一部を改正する法律",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
+      {
+        "revisionId": "417AC0000000097_20260625_508AC1000000050",
+        "enforcedAt": "2026-06-25",
+        "promulgatedAt": "2026-06-25",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508AC1000000050",
+        "amendmentLawNum": "令和八年法律第五十号",
+        "amendmentLawName": "郵政民営化法等の一部を改正する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      },
       {
         "revisionId": "417AC0000000097_20260812_508AC0000000064",
         "enforcedAt": "2026-08-12",
@@ -599877,19 +600191,21 @@
         "amendmentLawName": "金融商品取引法及び資金決済に関する法律の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      },
-      {
-        "revisionId": "417AC0000000097_20261224_508AC1000000050",
-        "enforcedAt": "2026-12-24",
-        "promulgatedAt": "2026-06-25",
-        "scheduledEnforcedAt": "2026-12-24",
-        "enforcementComment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
-        "amendmentLawId": "508AC1000000050",
-        "amendmentLawNum": "令和八年法律第五十号",
-        "amendmentLawName": "郵政民営化法等の一部を改正する法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
+      }
+    ],
+    "current": {
+      "revisionId": "417AC0000000097_20261201_508AC1000000050",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-06-25",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "508AC1000000050",
+      "amendmentLawNum": "令和八年法律第五十号",
+      "amendmentLawName": "郵政民営化法等の一部を改正する法律",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": [
       {
         "revisionId": "417AC0000000097_20270401_508AC1000000050",
         "enforcedAt": "2027-04-01",
@@ -599928,7 +600244,7 @@
     "titleKana": "にほんゆうせいかぶしきがいしゃほう",
     "abbrev": null,
     "category": "郵務",
-    "updatedAt": "2026-07-08T13:10:31+09:00",
+    "updatedAt": "2026-12-01T01:27:27+09:00",
     "promulgationDate": "2005-10-21",
     "repealStatus": "None",
     "repealDate": null,
@@ -599995,11 +600311,23 @@
         "amendmentLawName": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "417AC0000000098_20260625_508AC1000000050",
+        "enforcedAt": "2026-06-25",
+        "promulgatedAt": "2026-06-25",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508AC1000000050",
+        "amendmentLawNum": "令和八年法律第五十号",
+        "amendmentLawName": "郵政民営化法等の一部を改正する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "417AC0000000098_20260625_508AC1000000050",
-      "enforcedAt": "2026-06-25",
+      "revisionId": "417AC0000000098_20261201_508AC1000000050",
+      "enforcedAt": "2026-12-01",
       "promulgatedAt": "2026-06-25",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
@@ -600010,18 +600338,6 @@
       "amendmentType": "3"
     },
     "future": [
-      {
-        "revisionId": "417AC0000000098_20261224_508AC1000000050",
-        "enforcedAt": "2026-12-24",
-        "promulgatedAt": "2026-06-25",
-        "scheduledEnforcedAt": "2026-12-24",
-        "enforcementComment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
-        "amendmentLawId": "508AC1000000050",
-        "amendmentLawNum": "令和八年法律第五十号",
-        "amendmentLawName": "郵政民営化法等の一部を改正する法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
       {
         "revisionId": "417AC0000000098_20270401_508AC1000000050",
         "enforcedAt": "2027-04-01",
@@ -600048,7 +600364,7 @@
     "titleKana": "にほんゆうびんかぶしきがいしゃほう",
     "abbrev": null,
     "category": "郵務",
-    "updatedAt": "2026-11-01T00:31:48+09:00",
+    "updatedAt": "2026-12-01T01:27:44+09:00",
     "promulgationDate": "2005-10-21",
     "repealStatus": "None",
     "repealDate": null,
@@ -600151,21 +600467,19 @@
         "amendmentLawName": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "417AC0000000100_20260625_508AC1000000050",
-      "enforcedAt": "2026-06-25",
-      "promulgatedAt": "2026-06-25",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "508AC1000000050",
-      "amendmentLawNum": "令和八年法律第五十号",
-      "amendmentLawName": "郵政民営化法等の一部を改正する法律",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
+      {
+        "revisionId": "417AC0000000100_20260625_508AC1000000050",
+        "enforcedAt": "2026-06-25",
+        "promulgatedAt": "2026-06-25",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508AC1000000050",
+        "amendmentLawNum": "令和八年法律第五十号",
+        "amendmentLawName": "郵政民営化法等の一部を改正する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
+      },
       {
         "revisionId": "417AC0000000100_20261101_508AC1000000050",
         "enforcedAt": "2026-11-01",
@@ -600177,20 +600491,21 @@
         "amendmentLawName": "郵政民営化法等の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      },
-      {
-        "revisionId": "417AC0000000100_20261201_508AC1000000050",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2026-06-25",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "508AC1000000050",
-        "amendmentLawNum": "令和八年法律第五十号",
-        "amendmentLawName": "郵政民営化法等の一部を改正する法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "417AC0000000100_20261201_508AC1000000050",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-06-25",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "508AC1000000050",
+      "amendmentLawNum": "令和八年法律第五十号",
+      "amendmentLawName": "郵政民営化法等の一部を改正する法律",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "417AC0000000101",
@@ -600204,7 +600519,7 @@
     "titleKana": "どくりつぎょうせいほうじんゆうびんちょきんかんいせいめいほけんかんりゆうびんきょくねっとわーくしえんきこうほう",
     "abbrev": null,
     "category": "行政組織",
-    "updatedAt": "2026-07-08T13:14:13+09:00",
+    "updatedAt": "2026-12-01T01:29:10+09:00",
     "promulgationDate": "2005-10-21",
     "repealStatus": "None",
     "repealDate": null,
@@ -600283,11 +600598,23 @@
         "amendmentLawName": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "417AC0000000101_20260625_508AC1000000050",
+        "enforcedAt": "2026-06-25",
+        "promulgatedAt": "2026-06-25",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508AC1000000050",
+        "amendmentLawNum": "令和八年法律第五十号",
+        "amendmentLawName": "郵政民営化法等の一部を改正する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "417AC0000000101_20260625_508AC1000000050",
-      "enforcedAt": "2026-06-25",
+      "revisionId": "417AC0000000101_20261201_508AC1000000050",
+      "enforcedAt": "2026-12-01",
       "promulgatedAt": "2026-06-25",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
@@ -600298,18 +600625,6 @@
       "amendmentType": "3"
     },
     "future": [
-      {
-        "revisionId": "417AC0000000101_20261224_508AC1000000050",
-        "enforcedAt": "2026-12-24",
-        "promulgatedAt": "2026-06-25",
-        "scheduledEnforcedAt": "2026-12-24",
-        "enforcementComment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
-        "amendmentLawId": "508AC1000000050",
-        "amendmentLawNum": "令和八年法律第五十号",
-        "amendmentLawName": "郵政民営化法等の一部を改正する法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
       {
         "revisionId": "417AC0000000101_20270401_508AC1000000050",
         "enforcedAt": "2027-04-01",
@@ -625772,7 +626087,7 @@
     "titleKana": "にほんゆうせいかぶしきがいしゃほうせこうきそく",
     "abbrev": null,
     "category": "郵務",
-    "updatedAt": "2024-04-17T09:15:41+09:00",
+    "updatedAt": "2026-12-01T01:29:29+09:00",
     "promulgationDate": "2006-01-20",
     "repealStatus": "None",
     "repealDate": null,
@@ -625815,17 +626130,29 @@
         "amendmentLawName": "郵便法施行規則等の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "418M60000008003_20240401_506M60000008019",
+        "enforcedAt": "2024-04-01",
+        "promulgatedAt": "2024-03-27",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60000008019",
+        "amendmentLawNum": "令和六年総務省令第十九号",
+        "amendmentLawName": "日本郵政株式会社法施行規則及び日本郵便株式会社法施行規則の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "418M60000008003_20240401_506M60000008019",
-      "enforcedAt": "2024-04-01",
-      "promulgatedAt": "2024-03-27",
+      "revisionId": "418M60000008003_20261201_508M60000008123",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60000008019",
-      "amendmentLawNum": "令和六年総務省令第十九号",
-      "amendmentLawName": "日本郵政株式会社法施行規則及び日本郵便株式会社法施行規則の一部を改正する省令",
+      "amendmentLawId": "508M60000008123",
+      "amendmentLawNum": "令和八年総務省令第百二十三号",
+      "amendmentLawName": "日本郵政株式会社法施行規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -639418,7 +639745,7 @@
     "titleKana": "こうせいほごほう",
     "abbrev": null,
     "category": "刑事",
-    "updatedAt": "2026-05-21T02:40:35+09:00",
+    "updatedAt": "2026-12-01T01:30:10+09:00",
     "promulgationDate": "2007-06-15",
     "repealStatus": "None",
     "repealDate": null,
@@ -639593,33 +639920,33 @@
         "amendmentLawName": "日本国の自衛隊と我が国以外の締約国の軍隊との間における相互のアクセス及び協力の円滑化に関する日本国と我が国以外の締約国との間の協定の実施に関する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "419AC0000000088_20260521_507AC0000000039",
+        "enforcedAt": "2026-05-21",
+        "promulgatedAt": "2025-05-23",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "507AC0000000039",
+        "amendmentLawNum": "令和七年法律第三十九号",
+        "amendmentLawName": "情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "419AC0000000088_20260521_507AC0000000039",
-      "enforcedAt": "2026-05-21",
-      "promulgatedAt": "2025-05-23",
+      "revisionId": "419AC0000000088_20261201_507AC0000000082",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2025-12-10",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "507AC0000000039",
-      "amendmentLawNum": "令和七年法律第三十九号",
-      "amendmentLawName": "情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律",
+      "amendmentLawId": "507AC0000000082",
+      "amendmentLawNum": "令和七年法律第八十二号",
+      "amendmentLawName": "更生保護制度の充実を図るための保護司法等の一部を改正する法律",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
     "future": [
-      {
-        "revisionId": "419AC0000000088_20261209_507AC0000000082",
-        "enforcedAt": "2026-12-09",
-        "promulgatedAt": "2025-12-10",
-        "scheduledEnforcedAt": "2026-12-09",
-        "enforcementComment": "公布の日から起算して一年を超えない範囲内において政令で定める日",
-        "amendmentLawId": "507AC0000000082",
-        "amendmentLawNum": "令和七年法律第八十二号",
-        "amendmentLawName": "更生保護制度の充実を図るための保護司法等の一部を改正する法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
       {
         "revisionId": "419AC0000000088_20270331_507AC0000000039",
         "enforcedAt": "2027-03-31",
@@ -639633,11 +639960,11 @@
         "amendmentType": "3"
       },
       {
-        "revisionId": "419AC0000000088_20270609_507AC0000000082",
-        "enforcedAt": "2027-06-09",
+        "revisionId": "419AC0000000088_20270601_507AC0000000082",
+        "enforcedAt": "2027-06-01",
         "promulgatedAt": "2025-12-10",
-        "scheduledEnforcedAt": "2027-06-09",
-        "enforcementComment": "公布の日から起算して一年六月を超えない範囲内において政令で定める日",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
         "amendmentLawId": "507AC0000000082",
         "amendmentLawNum": "令和七年法律第八十二号",
         "amendmentLawName": "更生保護制度の充実を図るための保護司法等の一部を改正する法律",
@@ -648710,7 +649037,7 @@
     "titleKana": "にほんゆうびんかぶしきがいしゃほうしこうきそく",
     "abbrev": null,
     "category": "郵務",
-    "updatedAt": "2026-11-12T10:17:57+09:00",
+    "updatedAt": "2026-12-01T01:30:32+09:00",
     "promulgationDate": "2007-03-26",
     "repealStatus": "None",
     "repealDate": null,
@@ -648777,24 +649104,10 @@
         "amendmentLawName": "日本郵政株式会社法施行規則及び日本郵便株式会社法施行規則の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "419M60000008037_20261101_508M60000008123",
-      "enforcedAt": "2026-11-01",
-      "promulgatedAt": "2026-10-30",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "508M60000008123",
-      "amendmentLawNum": "令和八年総務省令第百二十三号",
-      "amendmentLawName": "日本郵政株式会社法施行規則等の一部を改正する省令",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
       {
-        "revisionId": "419M60000008037_20261201_508M60000008123",
-        "enforcedAt": "2026-12-01",
+        "revisionId": "419M60000008037_20261101_508M60000008123",
+        "enforcedAt": "2026-11-01",
         "promulgatedAt": "2026-10-30",
         "scheduledEnforcedAt": null,
         "enforcementComment": null,
@@ -648804,7 +649117,20 @@
         "amendmentLawNameKana": null,
         "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "419M60000008037_20261201_508M60000008123",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "508M60000008123",
+      "amendmentLawNum": "令和八年総務省令第百二十三号",
+      "amendmentLawName": "日本郵政株式会社法施行規則等の一部を改正する省令",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "419M60000008051",
@@ -663388,7 +663714,7 @@
     "titleKana": "いっぱんしゃだんほうじんとうとうききそく",
     "abbrev": null,
     "category": "民事",
-    "updatedAt": "2024-10-09T11:10:04+09:00",
+    "updatedAt": "2026-12-01T01:31:26+09:00",
     "promulgationDate": "2008-08-01",
     "repealStatus": "None",
     "repealDate": null,
@@ -663479,16 +663805,28 @@
         "amendmentLawName": "不動産登記規則等の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "420M60000010048_20241001_506M60000010028",
+        "enforcedAt": "2024-10-01",
+        "promulgatedAt": "2024-04-16",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60000010028",
+        "amendmentLawNum": "令和六年法務省令第二十八号",
+        "amendmentLawName": "商業登記規則等の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "420M60000010048_20241001_506M60000010028",
-      "enforcedAt": "2024-10-01",
-      "promulgatedAt": "2024-04-16",
+      "revisionId": "420M60000010048_20261201_508M60000010051",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-10-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60000010028",
-      "amendmentLawNum": "令和六年法務省令第二十八号",
+      "amendmentLawId": "508M60000010051",
+      "amendmentLawNum": "令和八年法務省令第五十一号",
       "amendmentLawName": "商業登記規則等の一部を改正する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
@@ -666729,7 +667067,7 @@
     "titleKana": "かくねんりょうぶっしつまたはかくねんりょうぶっしつによっておせんされたもののだいいっしゅはいきぶつまいせつのじぎょうにかんするきそく",
     "abbrev": null,
     "category": "工業",
-    "updatedAt": "2024-06-12T10:48:12+09:00",
+    "updatedAt": "2026-12-01T01:32:33+09:00",
     "promulgationDate": "2008-03-28",
     "repealStatus": "None",
     "repealDate": null,
@@ -666904,17 +667242,29 @@
         "amendmentLawName": "原子力規制委員会の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する規則",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "420M60000400023_20240530_506M60080000003",
+        "enforcedAt": "2024-05-30",
+        "promulgatedAt": "2024-05-30",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506M60080000003",
+        "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
+        "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "420M60000400023_20240530_506M60080000003",
-      "enforcedAt": "2024-05-30",
-      "promulgatedAt": "2024-05-30",
+      "revisionId": "420M60000400023_20261201_508M60080000008",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-11-05",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506M60080000003",
-      "amendmentLawNum": "令和六年原子力規制委員会規則第三号",
-      "amendmentLawName": "核燃料物質の使用等に関する規則等の一部を改正する規則",
+      "amendmentLawId": "508M60080000008",
+      "amendmentLawNum": "令和八年原子力規制委員会規則第八号",
+      "amendmentLawName": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -691954,7 +692304,7 @@
     "titleKana": "ひがしにほんだいしんさいからのふっこうのためのしさくをじっしするためにひつようなざいげんのかくほにかんするとくべつそちほう",
     "abbrev": "復興財源確保法",
     "category": "国債",
-    "updatedAt": "2026-10-09T17:44:55+09:00",
+    "updatedAt": "2026-12-01T01:34:39+09:00",
     "promulgationDate": "2011-12-02",
     "repealStatus": "None",
     "repealDate": null,
@@ -692321,33 +692671,33 @@
         "amendmentLawName": "所得税法等の一部を改正する法律",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "423AC0000000117_20260401_506AC0000000008",
+        "enforcedAt": "2026-04-01",
+        "promulgatedAt": "2024-03-30",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "506AC0000000008",
+        "amendmentLawNum": "令和六年法律第八号",
+        "amendmentLawName": "所得税法等の一部を改正する法律",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "423AC0000000117_20260401_506AC0000000008",
-      "enforcedAt": "2026-04-01",
-      "promulgatedAt": "2024-03-30",
+      "revisionId": "423AC0000000117_20261201_508AC0000000012",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-03-31",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "506AC0000000008",
-      "amendmentLawNum": "令和六年法律第八号",
+      "amendmentLawId": "508AC0000000012",
+      "amendmentLawNum": "令和八年法律第十二号",
       "amendmentLawName": "所得税法等の一部を改正する法律",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
     "future": [
-      {
-        "revisionId": "423AC0000000117_20261201_508AC0000000012",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2026-03-31",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": "508AC0000000012",
-        "amendmentLawNum": "令和八年法律第十二号",
-        "amendmentLawName": "所得税法等の一部を改正する法律",
-        "amendmentLawNameKana": null,
-        "amendmentType": "3"
-      },
       {
         "revisionId": "423AC0000000117_20270101_508AC0000000012",
         "enforcedAt": "2027-01-01",
@@ -722676,9 +723026,9 @@
     "lawType": "Act",
     "title": "いじめ防止対策推進法",
     "titleKana": "いじめぼうしたいさくすいしんほう",
-    "abbrev": "いじめ防止法,いじめ対策法",
+    "abbrev": "いじめ対策法,いじめ防止法",
     "category": "教育",
-    "updatedAt": "2025-04-02T10:43:18+09:00",
+    "updatedAt": "2026-11-30T11:44:49+09:00",
     "promulgationDate": "2013-06-28",
     "repealStatus": "None",
     "repealDate": null,
@@ -733314,7 +733664,7 @@
     "titleKana": "こうてきねんきんせいどのけんぜんせいおよびしんらいせいのかくほのためのこうせいねんきんほけんほうとうのいちぶをかいせいするほうりつのせこうにともなうけいかそちにかんするせいれい",
     "abbrev": "公的年金制度の健全性及び信頼性の確保のための厚生年金法等の一部を改正する法律の施行に伴う経過措置に関する政令",
     "category": "社会保険",
-    "updatedAt": "2026-10-01T06:09:52+09:00",
+    "updatedAt": "2026-12-01T01:35:11+09:00",
     "promulgationDate": "2014-03-24",
     "repealStatus": "None",
     "repealDate": null,
@@ -733513,34 +733863,33 @@
         "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の施行に伴う関係政令の整備等に関する政令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
-      }
-    ],
-    "current": {
-      "revisionId": "426CO0000000074_20261001_508CO0000000276",
-      "enforcedAt": "2026-10-01",
-      "promulgatedAt": "2026-09-11",
-      "scheduledEnforcedAt": null,
-      "enforcementComment": null,
-      "amendmentLawId": "508CO0000000276",
-      "amendmentLawNum": "令和八年政令第二百七十六号",
-      "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備に関する政令",
-      "amendmentLawNameKana": null,
-      "amendmentType": "3"
-    },
-    "future": [
+      },
       {
-        "revisionId": "426CO0000000074_20261201_507CO0000000442",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2025-12-24",
+        "revisionId": "426CO0000000074_20261001_508CO0000000276",
+        "enforcedAt": "2026-10-01",
+        "promulgatedAt": "2026-09-11",
         "scheduledEnforcedAt": null,
         "enforcementComment": null,
-        "amendmentLawId": "507CO0000000442",
-        "amendmentLawNum": "令和七年政令第四百四十二号",
-        "amendmentLawName": "国民年金基金令等の一部を改正する政令",
+        "amendmentLawId": "508CO0000000276",
+        "amendmentLawNum": "令和八年政令第二百七十六号",
+        "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備に関する政令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
       }
-    ]
+    ],
+    "current": {
+      "revisionId": "426CO0000000074_20261201_507CO0000000442",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2025-12-24",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": null,
+      "amendmentLawId": "507CO0000000442",
+      "amendmentLawNum": "令和七年政令第四百四十二号",
+      "amendmentLawName": "国民年金基金令等の一部を改正する政令",
+      "amendmentLawNameKana": null,
+      "amendmentType": "3"
+    },
+    "future": []
   },
   {
     "lawId": "426CO0000000095",
@@ -741172,7 +741521,7 @@
     "titleKana": "こうてきねんきんせいどのけんぜんせいおよびしんらいせいのかくほのためのこうせいねんきんほけんほうとうのいちぶをかいせいするほうりつのせこうにともなうこうせいろうどうしょうかんけいしょうれいのせいびとうおよびけいかそちにかんするしょうれい",
     "abbrev": "公的年金制度の健全性及び信頼性の確保のための厚生年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等及び経過措置に関する省令",
     "category": "社会保険",
-    "updatedAt": "2026-04-15T12:41:26+09:00",
+    "updatedAt": "2026-12-01T01:37:40+09:00",
     "promulgationDate": "2014-03-24",
     "repealStatus": "None",
     "repealDate": null,
@@ -741335,17 +741684,29 @@
         "amendmentLawName": "国民年金基金規則等の一部を改正する省令",
         "amendmentLawNameKana": null,
         "amendmentType": "3"
+      },
+      {
+        "revisionId": "426M60000100020_20260401_508M60000100048",
+        "enforcedAt": "2026-04-01",
+        "promulgatedAt": "2026-03-27",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": "508M60000100048",
+        "amendmentLawNum": "令和八年厚生労働省令第四十八号",
+        "amendmentLawName": "国民年金基金規則等の一部を改正する省令",
+        "amendmentLawNameKana": null,
+        "amendmentType": "3"
       }
     ],
     "current": {
-      "revisionId": "426M60000100020_20260401_508M60000100048",
-      "enforcedAt": "2026-04-01",
-      "promulgatedAt": "2026-03-27",
+      "revisionId": "426M60000100020_20261201_508M60000100111",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-06-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": "508M60000100048",
-      "amendmentLawNum": "令和八年厚生労働省令第四十八号",
-      "amendmentLawName": "国民年金基金規則等の一部を改正する省令",
+      "amendmentLawId": "508M60000100111",
+      "amendmentLawNum": "令和八年厚生労働省令第百十一号",
+      "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係省令の整備等及び経過措置に関する省令",
       "amendmentLawNameKana": null,
       "amendmentType": "3"
     },
@@ -744696,7 +745057,7 @@
     "titleKana": "けいざいさんぎょうしょうかんけいさんぎょうきょうそうりょくきょうかほうしこうきそく",
     "abbrev": null,
     "category": "産業通則",
-    "updatedAt": "2026-08-20T09:56:45+09:00",
+    "updatedAt": "2026-11-30T14:07:16+09:00",
     "promulgationDate": "2014-01-17",
     "repealStatus": "None",
     "repealDate": null,
@@ -804684,25 +805045,38 @@
     "titleKana": "かくていきょしゅつねんきんにおけるたせいどかけきんそうとうがくおよびきょうさいかけきんそうとうがくのさんていにかんするしょうれい",
     "abbrev": null,
     "category": "社会保険",
-    "updatedAt": "2024-12-01T00:32:12+09:00",
+    "updatedAt": "2026-12-01T01:39:38+09:00",
     "promulgationDate": "2021-09-01",
     "repealStatus": "None",
     "repealDate": null,
     "remainInForce": false,
     "mission": "New",
     "currentRevisionStatus": "CurrentEnforced",
-    "past": [],
+    "past": [
+      {
+        "revisionId": "503M60000100150_20241201_000000000000000",
+        "enforcedAt": "2024-12-01",
+        "promulgatedAt": "2021-09-01",
+        "scheduledEnforcedAt": null,
+        "enforcementComment": null,
+        "amendmentLawId": null,
+        "amendmentLawNum": null,
+        "amendmentLawName": null,
+        "amendmentLawNameKana": null,
+        "amendmentType": "1"
+      }
+    ],
     "current": {
-      "revisionId": "503M60000100150_20241201_000000000000000",
-      "enforcedAt": "2024-12-01",
-      "promulgatedAt": "2021-09-01",
+      "revisionId": "503M60000100150_20261201_508M60000100111",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-06-30",
       "scheduledEnforcedAt": null,
       "enforcementComment": null,
-      "amendmentLawId": null,
-      "amendmentLawNum": null,
-      "amendmentLawName": null,
+      "amendmentLawId": "508M60000100111",
+      "amendmentLawNum": "令和八年厚生労働省令第百十一号",
+      "amendmentLawName": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係省令の整備等及び経過措置に関する省令",
       "amendmentLawNameKana": null,
-      "amendmentType": "1"
+      "amendmentType": "3"
     },
     "future": []
   },
@@ -834059,29 +834433,27 @@
     "titleKana": "こうえきつうほうしゃほごほうだいじゅうろくじょうだいいっこうのきていによるたちいりけんさをするしょくいんのけいたいするみぶんをしめすしょうめいしょのようしきをさだめるないかくふれい",
     "abbrev": null,
     "category": "労働",
-    "updatedAt": "2026-06-30T13:22:46+09:00",
+    "updatedAt": "2026-12-01T01:40:12+09:00",
     "promulgationDate": "2026-06-23",
     "repealStatus": "None",
     "repealDate": null,
     "remainInForce": false,
     "mission": "New",
-    "currentRevisionStatus": "UnEnforced",
+    "currentRevisionStatus": "CurrentEnforced",
     "past": [],
-    "current": null,
-    "future": [
-      {
-        "revisionId": "508M60000002056_20261201_000000000000000",
-        "enforcedAt": "2026-12-01",
-        "promulgatedAt": "2026-06-23",
-        "scheduledEnforcedAt": null,
-        "enforcementComment": null,
-        "amendmentLawId": null,
-        "amendmentLawNum": null,
-        "amendmentLawName": null,
-        "amendmentLawNameKana": null,
-        "amendmentType": "1"
-      }
-    ]
+    "current": {
+      "revisionId": "508M60000002056_20261201_000000000000000",
+      "enforcedAt": "2026-12-01",
+      "promulgatedAt": "2026-06-23",
+      "scheduledEnforcedAt": null,
+      "enforcementComment": "",
+      "amendmentLawId": null,
+      "amendmentLawNum": null,
+      "amendmentLawName": null,
+      "amendmentLawNameKana": null,
+      "amendmentType": "1"
+    },
+    "future": []
   },
   {
     "lawId": "508M60000002063",
